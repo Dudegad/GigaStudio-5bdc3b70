@@ -1,5 +1,4 @@
-# Настройки для бесплатного деплоя на Render (https://render.com/docs/blueprint-spec).
-# При создании сервиса через Blueprint Render прочитает этот файл автоматически.
+# Настройки для бесплатного деплоя на Render.
 services:
   - type: web
     name: smotrim-vmeste
